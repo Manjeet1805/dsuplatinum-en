@@ -1,7 +1,7 @@
 /* TEAM */
 Founder: Manjeet
-Company: DSU Platinum / SWISS MEDIA FZCO
-Location: Dubai, United Arab Emirates
+Company: DSU Platinum / MSS Group Limited
+Location: Hong Kong
 
 /* SITE */
 Last update: 2026-11-26
