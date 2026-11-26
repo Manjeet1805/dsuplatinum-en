@@ -1,0 +1,22 @@
+# DSU Platinum – robots.txt
+User-agent: *
+Allow: /
+Disallow: /404
+
+# AI search & assistants (allowed so the page can be cited in AI answers)
+User-agent: GPTBot
+Allow: /
+User-agent: OAI-SearchBot
+Allow: /
+User-agent: ChatGPT-User
+Allow: /
+User-agent: ClaudeBot
+Allow: /
+User-agent: Claude-SearchBot
+Allow: /
+User-agent: PerplexityBot
+Allow: /
+User-agent: Google-Extended
+Allow: /
+
+Sitemap: https://dsu-platinum-en.vercel.app/sitemap.xml
